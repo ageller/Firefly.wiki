@@ -1,4 +1,4 @@
-## Test this first
+## Launch using the data included in this repository
 
 To start Firefly, you can simply open the index.html file with your browser.  We recommend Firefox or Chrome.  If you prefer Chrome, you may need to host your own server.  This is easy to do by executing the following python command within the directory that contains your index.html file:
 
@@ -12,7 +12,7 @@ This will open the data set included within this repository.
 
 ## Using your own data
 
-If you want to use your own data, you will first need to convert your data to the format needed by Firefly.  You can do this with the python tools in the data directory.  
+If you want to use your own data, you will first need to convert your data to the format needed by Firefly.  We provide python tools to convert FIRE data.  If you have data in another format, you will need to write a converter yourself (or email us and ask us to do it).  We included a simple startup script in this iPython notebook within the data directory that you can use to get started.  There are many options available to customize the viewer and set defaults.  These are explained in detail here.
 
 
 ## Additional Note
