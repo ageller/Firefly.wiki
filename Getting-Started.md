@@ -16,7 +16,7 @@ This will open the data set included within this repository.
 
 ## Controls within Firefly
 
-Please see here.
+Interaction within Firefly should be intuitive, with the usual click drag and mouse wheel behavior.  There is also a user interface with many options.  Please see [here](https://github.com/ageller/Firefly/wiki/Controls-in-Firefly) for an in-depth description of this user interface Controls panel. 
 
 ## Using your own data
 
