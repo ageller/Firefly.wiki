@@ -17,9 +17,9 @@ In practice, you probably don't want to edit this python code directly.  Instead
 
 In general, the FIREreader class will to the following:
 
-* Read in the hdf5 files within the FIREreader.directory and FIREreader.snapnum location into a python dictionary.
-* Save the keys from the dictionary that you define within the "returnKeys" parameter.
-* Set options that will be used to display the data (e.g., the default particle sizes, colors, names, which data to include as Filters, etc.)
-* Create the a new directory within your data directory, and place a number of .json files (e.g., FIREdataGas*.json) containing chunks of the full data set
-* Create another .json file (e.g., FIREdataOptions.json) that stores the options you defined to customize the Firefly interface, and defaults.
-* Create another .json file (filenames.json) that points Firefly to the rest of the data files. 
+1. Read in the hdf5 files within the FIREreader.directory and FIREreader.snapnum location into a python dictionary.
+2. Save the keys from the dictionary that you define within the "returnKeys" parameter.
+3. Set options that will be used to display the data (e.g., the default particle sizes, colors, names, which data to include as Filters, etc.)
+4. Create the a new directory within your data directory, and place a number of .json files (e.g., FIREdataGas*.json) containing chunks of the full data set
+5. Create another .json file (e.g., FIREdataOptions.json) that stores the options you defined to customize the Firefly interface, and defaults.
+6. Create another .json file (filenames.json) that points Firefly to the rest of the data files. 
