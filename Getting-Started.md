@@ -14,6 +14,10 @@ Once this SimpleHTTPServer is running, you can open Chrome, and enter the url : 
 
 This will open the data set included within this repository.  
 
+## Controls within Firefly
+
+Please see here.
+
 ## Using your own data
 
 If you want to use your own data, you will first need to convert your data to the format needed by Firefly.  We provide python tools to convert FIRE data.  If you have data in another format, you will need to write a converter yourself (or email us and ask us to do it).  We included a simple startup script in this iPython notebook within the data directory that you can use to get started.  There are many options available to customize the viewer and set defaults.  These are explained in detail [here](https://github.com/ageller/Firefly/wiki/Python-Data-Converter).
