@@ -1,3 +1,1 @@
-some text
-
-![User Interface](../../src/docs/UI.png)
+![User Interface](https://github.com/ageller/Firefly/blob/master/src/docs/UI.png)
