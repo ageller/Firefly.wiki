@@ -51,3 +51,16 @@ Below, you will see three buttons.  "Save" allows you to mark the current locati
 Below those buttons, is the "Friction" slider and text entry box.  For Trackball mode, this controls the rate that the camera stops moving after you release the mouse.  For Fly mode this controls the speed that you move around while pressing the keyboard control buttons.  
 
 Finally, there is a "Stereo" checkbox, slider and text entry box.  If you click the checkbox, the renderer changes to stereoscopic side-by-side mode.  The slider and text entry box controls the separation between the cameras in the stereoscopic mode.  This can be used with a 3D display and glasses that can overlay the two images to produce a 3D image.
+
+### Decimation
+
+Below the Camera Controls is the Decimation slider and text entry box.  Larger values of decimation causes less particles to be drawn.  (The minimum value is 1.)
+
+### Particles
+
+Each particle type will receive it's own control sub-panel.  In the example above, we show two different particle types: Gas and Stars.  Initially these sub-panels will be collapsed (as shown for Stars above).  Within this collapsed view, from left to right, you have a switch to turn the particles on or off, a slider and text box to change the particle size, and a colored box to change the change the particle's color.
+
+If you click on the downward facing triangle on the right side of the sub-panel, you can expand the sub-panel to review additional controls (as shown for Gas above). Within this expanded sub-panel the first item is a slider and text box for "N", which controls the number of particles that will be drawn. (The default is to draw all, and you can slide this to lower values to draw less.) This is analogous to the global Decimation slider, but works on each particle separately. 
+
+If you provide velocities to Firefly, you will get controls to "Plot Velocity Vectors", which a checkbox and a dropdown menu.  If you click the checkbox, the points will be converted to lines (by default), where the 
+
