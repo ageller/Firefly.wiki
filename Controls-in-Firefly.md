@@ -6,7 +6,7 @@ Similar intuitive controls should work on a mobile device, though this has not b
 
 If you use the user interface (see below) to uncheck the center "Lock" button, or you provide your own initial camera rotation using the python tool (see [here](https://github.com/ageller/Firefly/wiki/Python-Data-Converter)).  You will switch to the "Fly controls" from the three.js library.  Fly controls utilize the keyboard:
 
-WASD : move, R|F : up|down, Q|E : roll, up|down : pitch, left|right: yaw.
+**WASD**: move, **R|F**: up|down, **Q|E**: roll, **up|down**: pitch, **left|right**: yaw.
 
 Fly mode gives you more freedom to move about.  You are not constrained to a center position as you are in Trackball mode.  
 
