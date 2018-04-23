@@ -4,7 +4,7 @@ Within the data directory, there is one python code (FIREreader.py) and a few ex
 
 ## FIREreader.py 
 
-This contains the FIREreader class that does all the hard lifting.  There are many options that you can set.  Perhaps the best way to view all of the available options is to print the docstring : 
+This contains the FIREreader class that does all the heavy lifting.  There are many options that you can set.  Perhaps the best way to view all of the available options is to print the docstring : 
 
 ```
 $ python
@@ -12,3 +12,5 @@ $ python
 >>> print(FIREreader.__doc__)
 
 ```
+
+In practice, you probably don't want to edit this python code directly.  Instead you can import this into an iPython notebook (or another stand-alone Python code), and set the options in the notebook.
