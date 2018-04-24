@@ -14,7 +14,7 @@ If you use the user interface (see below) to uncheck the center "Lock" button, o
 [//]: # (* **Q|E** roll) 
 [//]: # (* **up|down** pitch) 
 [//]: # (* **left|right** yaw)
----!>
+-->
 
 Fly mode gives you more freedom to move about.  You are not constrained to a center position as you are in Trackball mode.  
 
