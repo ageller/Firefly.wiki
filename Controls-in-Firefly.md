@@ -8,10 +8,10 @@ If you use the user interface (see below) to uncheck the center "Lock" button, o
 
 * **WASD** move 
 * **R|F** up|down 
-[comment]: <> (The three controls below are possible, but I commented them out in this version so that we can have a seamless transition between Fly and Trackball controls)
-[comment]: <> (* **Q|E** roll) 
-[comment]: <> (* **up|down** pitch) 
-[comment]: <> (* **left|right** yaw)
+[//]: # (The three controls below are possible, but I commented them out in this version so that we can have a seamless transition between Fly and Trackball controls)
+[//]: # (* **Q|E** roll) 
+[//]: # (* **up|down** pitch) 
+[//]: # (* **left|right** yaw)
 
 Fly mode gives you more freedom to move about.  You are not constrained to a center position as you are in Trackball mode.  
 
