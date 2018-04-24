@@ -8,7 +8,7 @@ If you use the user interface (see below) to uncheck the center "Lock" button, o
 
 * **WASD** move 
 * **R|F** up|down
-* **shift** reduces your speed by a factor of 10 
+* **shift** reduces your speed by a factor of 10 (hold shift while pressing another key) 
 
 <!---
 The three controls below are possible, but I commented them out in this version so that we can have a seamless transition between Fly and Trackball controls:
