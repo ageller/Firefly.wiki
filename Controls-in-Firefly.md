@@ -41,9 +41,17 @@ Click on the green Fullscreen button to resize the window into fullscreen mode. 
 
 This button will take a snapshot of the current view (without the Controls panel).  There are two text boxes with numbers that you can change (here showing 1920, 1200).  These define the width and height, respectively of the snapshot.  When you click this button, you should be prompted to download the snapshot as a png file.  This feature may work best in Firefox.  
 
-### Reset
+### Save Preset
+
+This button will save a file names "preset.json" to your computer.  This preset file contains all the information needed to restart Firefly from the current configuration. In some browsers, this file will be downloaded automatically to your Downloads folder.  You can move this file wherever you want, and rename it (but do not change it's contents.)
+
+### Reset to Default
 
 Click this button to reset all values to the defaults that were used when Firefly launched.
+
+### Reset to Preset
+
+Click this button to reset all values to a preset file that you either created with the python reader (see [here](https://github.com/ageller/Firefly/wiki/Python-Data-Converter)), or by clicking the Save Preset button.  When you click Reset to Preset, you will be prompted to locate a preset file on your computer.  Once you select it, Firefly will reset to the configuration saved in the preset file.
 
 ### Camera Controls
 
