@@ -25,7 +25,7 @@ One workflow could be to switch to Fly controls.  Fly around to a region of inte
 
 ![User Interface](https://github.com/ageller/Firefly/blob/master/src/docs/UI.png)
 
-Firefly also contains a user interface (pictured above) that enables further control over what data is displayed.  (This Controls interface is fully customizable, from within the python data converter; see (here)[https://github.com/ageller/Firefly/wiki/Python-Data-Converter]).
+Firefly also contains a user interface (pictured above) that enables further control over what data is displayed.  (This Controls interface is fully customizable, from within the python data converter; see [here](https://github.com/ageller/Firefly/wiki/Python-Data-Converter)).
 
 Within this Controls, you will see the following:
 
