@@ -2,6 +2,6 @@ The python FIREreader.py code will convert your hdf5 data set into a format that
 
 If you use FIREreader.py to create a dataset for Firefly, and then you want to use FIREreader.py to create a second data set, first you should rename "filenames.json" so that it is not automatically overwritten.  
 
-To load different data sets, you will need to replace your "filenames.json" file with the one associated with the snapshot you want.  
+To load different data sets, you will need to replace your "filenames.json" file with the one associated with the snapshot you want to view (and reload the browser).  
 
 In the future, we plan to make this process more seamless, but for now, this method should work.
