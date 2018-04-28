@@ -53,6 +53,10 @@ Click this button to reset all values to the defaults that were used when Firefl
 
 Click this button to reset all values to a preset file that you either created with the python reader (see [here](https://github.com/ageller/Firefly/wiki/Python-Data-Converter)), or by clicking the Save Preset button.  When you click Reset to Preset, you will be prompted to locate a preset file on your computer.  Once you select it, Firefly will reset to the configuration saved in the preset file.
 
+### Load New Data
+
+Click this button to select a new data set to display in Firefly.  Once clicked, you will be prompted to select a directory on your computer that contains the json files produced by FIREreader.py.  Note, after you select the directory, some browsers may show a default warning message that you are about to upload many files to the site and to only do so if you trust the site. Please allow Firefly to upload these files.  Also, note that for most browsers, you will only be able to select a directory that is within your data directory. Please keep your json files there.
+
 ### Camera Controls
 
 Upon startup this sub-panel will be collapsed (of the same size as the previous three buttons).  Click on the downward facing arrow on the right side to expand the sub-panel, as shown in the image above.  Within the Camera Controls, you will see the current values of the Center, Camera and Rotation.  These are updated as you change the view (with your mouse or keyboard; see above).  You cannot edit these fields directly.  
