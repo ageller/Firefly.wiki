@@ -25,9 +25,11 @@ If you want to use your own data, you will first need to convert your data to th
 
 ## Additional Notes
 
-Some browsers store more or less data in the cache.  If you make a change to your data files, and reload the browser, but don't see the expected change in the visualization, this may be because the browser is using old cached files.  In this case, we recommend clearing your browser's cache and reloading.  For instance, in Chrome, you can click "Chrome -> Clear Browsing Data ...", the click the "Clear Data" button in the "Settings" window that is opened.  A long click on the reload button can also bring up a menu allowing you to "Empty Cache and Hard Reload".  Either (or both) of these should solve this problem. 
+* Some browsers store more or less data in the cache.  If you make a change to your data files, and reload the browser, but don't see the expected change in the visualization, this may be because the browser is using old cached files.  In this case, we recommend clearing your browser's cache and reloading.  For instance, in Chrome, you can click "Chrome -> Clear Browsing Data ...", the click the "Clear Data" button in the "Settings" window that is opened.  A long click on the reload button can also bring up a menu allowing you to "Empty Cache and Hard Reload".  Also holding "ctrl+F5" while clicking the reload button may help.  Either (or all) of these should solve this problem. 
 
-For very large amounts of data, you may need to increase the memory allowed in your browser.  To do so in Chrome, you can launch Chrome from the command line as (and change the numerical size value to something appropriate to your needs) :
+* Most browsers will only let you access data from a directory already within the Firefly directory tree.  We recommend keeping all your json files within the data directory.
+
+* For very large amounts of data, you may need to increase the memory allowed in your browser.  To do so in Chrome, you can launch Chrome from the command line as (and change the numerical size value to something appropriate to your needs) :
 
 ```
 > /Applications/Google\ Chrome.app/Contents/MacOS/./Google\ Chrome --args --js-flags="--max_old_space_size=8192"
