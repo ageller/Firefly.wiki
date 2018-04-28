@@ -15,14 +15,17 @@ $ python
 
 In practice, you probably don't want to edit this python code directly.  Instead you can import this into an iPython notebook (or a stand-alone Python code), and set the options in the notebook.
 
-In general, the FIREreader class will to the following:
+In general, the FIREreader class will do the following:
 
-* Read in the hdf5 files within the FIREreader.directory and FIREreader.snapnum location into a python dictionary.
-* Save the keys from the dictionary that you define within the "returnKeys" parameter.
-* Set options that will be used to display the data (e.g., the default particle sizes, colors, names, which data to include as Filters, etc.)
-* Create the a new directory within your data directory, and place a number of .json files (e.g., FIREdataGas*.json) containing chunks of the full data set
-* Create a .json file (e.g., FIREdataOptions.json) that stores the options you defined to customize the Firefly interface, and defaults.
-* Create a .json file (filenames.json) that points Firefly to the rest of the data files. 
+* Read in the hdf5 files within the FIREreader.directory and FIREreader.snapnum location into a python dictionary to be converted with .json format for Firefly.
+* Create a directory within your data directory (FIREreader.dataDir : either user-defined, or generated automatically based on the snapshot number) that will contain all the necessary .json files.
+* Save the keys from the dictionary that you define within the "returnKeys" parameter for use by Firefly.
+* Set options that will be used to display the data (e.g., the default particle sizes, colors, names, which data to include as filters, etc.)
+* Create the following .json files within the FIREreader.dataDir:
+    * multiple data files (e.g., FIREdataGas*.json) containing chunks of the full data set, 
+    * one options file (e.g., FIREdataOptions.json) that stores the options you defined to customize the Firefly interface, and defaults.
+    * Create a .json file (filenames.json) that points Firefly to the rest of the data files. 
+* Create a final .json file called startup.json within the data directory that points to the FIREreader.dataDir (used by Firefly at startup, though not technically required for Firefly to run).
 
 
 ## Using FIREreader.py
