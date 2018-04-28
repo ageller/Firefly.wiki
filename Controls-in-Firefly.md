@@ -31,7 +31,7 @@ Within this Controls, you will see the following:
 
 ### The top bar
 
-This contains the word Controls and an X or "hamburger" symbol.  Click in here to show or hide the Controls panel.
+This contains the word Controls and an X or "hamburger" symbol.  Click in here to show or hide the Controls panel.  If you click and drag in the top bar, you can move the Controls panel. 
 
 ### Fullscreen
 
