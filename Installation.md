@@ -1,6 +1,6 @@
 To install Firefly (on any operating system), please clone this GitHub repository :
 ```
-> git clone https://github.com/ageller/Firefly.git
+$ git clone https://github.com/ageller/Firefly.git
 ```
 
 Or, if you prefer, you can download the zip file and unpack it.  
