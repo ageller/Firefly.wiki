@@ -4,6 +4,7 @@ Firefly can easily be hosted on a cluster environment for two main benefits:
 
 The polite thing to do is to host from within an interactive session on a compute node, but a login node will work as well (and since calculations occur within the browser it is mostly inoffensive). 
 
+Note that this is the identical process to hosting a Jupyter notebook remotely on a cluster and accessing it through your local machine. 
 ## Host the server
 Identically to how you would host a `SimpleHTTPServer` using Python in order to run Firefly on Chrome, navigate to the Firefly directory where `index.html` is on the cluster and execute:
 ```
@@ -11,6 +12,7 @@ $ python -m SimpleHTTPServer xxxx
 ```
 Where `xxxx` is a 4 digit port of your choosing, omitting the port will default to 8000. 
 
+The server can also be hosted within a Jupyter notebook, as [described here](https://github.com/ageller/Firefly/wiki/Using-Firefly-Within-a-Jupyter-Notebook).
 ## Port-forward the localhost port you chose
 Next, you must connect `localhost:xxxx` on the cluster to your local machine's `localhost:xxxx`. This can be done from the terminal using `ssh -L` in two parts, first from the local machine to the login node and then from the login node to the compute node. With a simple alias in your `.bashrc` this can be combined into a single command:
 ```
