@@ -29,12 +29,12 @@ If you want to use your own data, you will first need to convert your data to th
 
 * Most browsers will only let you access data from a directory already within the Firefly directory tree.  We recommend keeping all your json files within the data directory, or adding symbolic links within the data directory pointing to elsewhere on your local disk, e.g., 
 ```
-> ln -s /home/mydirectory/snapdir_XXX  
+    > ln -s /home/mydirectory/snapdir_XXX  
 ```
 
 
 * For very large amounts of data, you may need to increase the memory allowed in your browser.  To do so in Chrome, you can launch Chrome from the command line as (and change the numerical size value to something appropriate to your needs) :
 
 ```
-> /Applications/Google\ Chrome.app/Contents/MacOS/./Google\ Chrome --args --js-flags="--max_old_space_size=8192"
+    > /Applications/Google\ Chrome.app/Contents/MacOS/./Google\ Chrome --args --js-flags="--max_old_space_size=8192"
 ```
