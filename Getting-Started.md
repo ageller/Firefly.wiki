@@ -29,7 +29,7 @@ If you want to use your own data, you will first need to convert your data to th
 
 * Most browsers will only let you access data from a directory already within the Firefly directory tree.  We recommend keeping all your json files within the data directory, or adding symbolic links within the data directory pointing to elsewhere on your local disk, e.g., 
 ```
-    $ ln -s /home/mydirectory/snapdir_XXX  
+    $ ln -s /home/mydirectory/snapdir_xxx  
 ```
 
 
