@@ -6,4 +6,7 @@ If you already have a data set loaded and displayed in Firefly, you can load a n
 
 Note, some browsers may show a default warning message that you are about to upload many files to the site and to only do so if you trust the site.  Please allow Firefly to upload these files. 
 
-Also, note that for most browsers, you will only be able to select a directory that is within your data directory.  Please keep your json files there.  
+Also, note that for most browsers, you will only be able to select a directory that is within your data directory.  Please keep your json files there or adding symbolic links within the data directory pointing to elsewhere on your local disk, e.g., 
+```
+> ln -s /home/mydirectory/snapdir_XXX  
+``` 
