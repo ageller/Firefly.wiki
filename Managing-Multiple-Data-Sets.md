@@ -24,4 +24,4 @@ You could edit this to contain the following:
  "3":"data\/snapdir_004"}
 ```
 
-With this startup.json, you would see a button when Firefly loads that, when clicked, will allow you to choose which data set to display.  In general, this method may be useful if you are running Firefly on a remote computer that contains all your data and port forwarding to your local browser (which can only see your local file system).  
+With this startup.json, you would see a button when Firefly loads that, when clicked, will allow you to choose which data set to display.  In general, this method may be useful if you are [running Firefly on a remote computer](https://github.com/ageller/Firefly/wiki/Hosting-Firefly-on-a-Cluster-Environment) that contains all your data and port forwarding to your local browser (which can only see your local file system).  
