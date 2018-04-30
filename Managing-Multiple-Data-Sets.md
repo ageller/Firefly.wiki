@@ -8,5 +8,5 @@ Note, some browsers may show a default warning message that you are about to upl
 
 Also, note that for most browsers, you will only be able to select a directory that is within your data directory.  Please keep your json files there or adding symbolic links within the data directory pointing to elsewhere on your local disk, e.g., 
 ```
-> ln -s /home/mydirectory/snapdir_XXX  
+$ ln -s /home/mydirectory/snapdir_XXX  
 ``` 
