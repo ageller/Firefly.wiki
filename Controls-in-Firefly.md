@@ -19,7 +19,7 @@ The three controls below are possible, but I commented them out in this version 
 
 Fly mode gives you more freedom to move about.  You are not constrained to a center position as you are in Trackball mode.  (If you are in Fly mode, pressing the space bar will switch you to Trackball mode, and vice versa.)
 
-One workflow could be to switch to Fly controls.  Fly around to a region of interest.  Then click the "Lock" button on the user interface (see below).  This switched you to Trackball mode and locks the center on your region of interest.  Within Trackball model, you can now view that region of interest from any angle, while always facing it. 
+One workflow could be to switch to Fly controls.  Fly around to a region of interest.  Then press the space bar (or click the "Lock" button on the user interface, see below).  This switches you to Trackball mode and locks the center on your region of interest.  Within Trackball mode, you can now view that region of interest from any angle, while always facing it. 
 
 ## User Interface
 
