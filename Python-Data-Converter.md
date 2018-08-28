@@ -36,4 +36,6 @@ We also provide an [example with customization](https://github.com/ageller/Firef
 
 An advanced tutorial for those familiar with the FIRE data is [available](https://github.com/ageller/Firefly/blob/master/data/openWithHaloFinder.ipynb) as well. This tutorial will show you how to add quantities derived from snapshot arrays to Firefly and filter by them.  In it, we open the AHF halo finder files to locate the main halo, compute the galactocentric radii of each particle, and add it as a filter-able quantity. We also compute the gas temperature (and add it as a filter-able quantity) and remove the center of mass velocity (of the star particles nearby the main halo) from the particles. 
 
+Our most prolific power-user has also shared their [workflow](https://github.com/ageller/Firefly/blob/master/data/convertLinefinderData.ipynb) for visualizing "worldlines" of particles using the particle tracking code [linefinder](https://github.com/zhafen/linefinder). It shows how you can extend the basic functionality of Firefly to create your own unique visualizations. 
+
 These examples can also be found in `.py` format [here](https://github.com/ageller/Firefly/tree/master/data/py_conversions).
