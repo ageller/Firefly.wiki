@@ -4,7 +4,7 @@
     * [Understanding Firefly's Input Requirements](https://github.com/ageller/Firefly/wiki/Understanding-Firefly's-JSON-Input-Requirements)
     * [Managing Multiple Datasets](https://github.com/ageller/Firefly/wiki/Managing-Multiple-Data-Sets)
 * [Controls](https://github.com/ageller/Firefly/wiki/Controls-In-Firefly)
-    * Filtering (stay tuned!)
+    * [Filtering](https://github.com/ageller/Firefly/wiki/Filtering)
 * [Python Frontend](https://github.com/ageller/Firefly/wiki/Python-Data-Converter)
     * [Class: Reader](https://github.com/ageller/Firefly/wiki/The-Reader-Class)
     * [Class: ParticleGroup](https://github.com/ageller/Firefly/wiki/The-ParticleGroup-Class)
