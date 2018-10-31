@@ -28,11 +28,10 @@ If you want to use your own data, you will first need to convert your data to th
 
 * Some browsers store more or less data in the cache.  If you make a change to your data files, and reload the browser, but don't see the expected change in the visualization, this may be because the browser is using old cached files.  In this case, we recommend clearing your browser's cache and reloading.  For instance, in Chrome, you can click "Chrome -> Clear Browsing Data ...", the click the "Clear Data" button in the "Settings" window that is opened.  A long click on the reload button can also bring up a menu allowing you to "Empty Cache and Hard Reload".  Also holding "ctrl+F5" while clicking the reload button may help.  Either (or all) of these should solve this problem. 
 
-* Most browsers will only let you access data from a directory already within the Firefly directory tree.  As such, you should keep all your json files within the data directory, or adding symbolic links within the data directory pointing to elsewhere on your local disk, e.g., 
+* Most browsers will only let you access data from a directory already within the Firefly directory tree.  As such, you should keep all your json files within the data directory, if you are using a `Reader` instance from `dataParser.py` then this is required! One trick to address this is to use symbolic links within the data directory pointing to elsewhere on your local disk, e.g., 
 ```
     $ ln -s /home/mydirectory/snapdir_xxx  
 ```
-If you are using a `Reader` instance from `dataParser.py` then this is required!
 
 * For very large amounts of data, you may need to increase the memory allowed in your browser.  To do so in Chrome, you can launch Chrome from the command line as (and change the numerical size value to something appropriate to your needs) :
 
