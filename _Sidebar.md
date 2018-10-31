@@ -2,7 +2,7 @@
 * [Getting Started](https://github.com/ageller/Firefly/wiki/Getting-Started)
     * [Installation](https://github.com/ageller/Firefly/wiki/Installation)
     * [Controls](https://github.com/ageller/Firefly/wiki/Controls-In-Firefly)
-    * [Understanding Firefly's Input Requirements](https://github.com/ageller/Firefly/wiki/Understanding-Firefly's-JSON-Output-Requirements)
+    * [Understanding Firefly's Input Requirements](https://github.com/ageller/Firefly/wiki/Understanding-Firefly's-JSON-Input-Requirements)
     * [Managing Multiple Datasets](https://github.com/ageller/Firefly/wiki/Managing-Multiple-Data-Sets)
 * [Python Frontend](https://github.com/ageller/Firefly/wiki/Python-Data-Converter)
     * [Class: Reader](https://github.com/ageller/Firefly/wiki/The-Reader-Class)
