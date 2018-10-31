@@ -35,7 +35,7 @@ In general, the `FIREreader` class will do the following:
 
 ## Using dataParser.py
 
-We provide a number of example iPython notebooks in the data directory that show how to use the FIREreader.py code to convert your data.  The [simplest example](https://github.com/ageller/Firefly/blob/master/data/customReader.ipynb) shows how one can load arbitrary arrays into Firefly using a cube of points as an example. We also show how one can customize the view settings with [an options instance](https://github.com/ageller/Firefly/blob/master/data/customOptions.ipynb)
+We provide a number of example iPython notebooks in the data directory that show how to use the FIREreader.py code to convert your data.  The [simplest example](https://github.com/ageller/Firefly/blob/master/data/customReader.ipynb) shows how one can load arbitrary arrays into Firefly using a cube of points as an example. We also show how one can customize the view settings with [an options instance](https://github.com/ageller/Firefly/blob/master/data/customOptions.ipynb).
 
 The simplest example that uses FIRE simulation data [is here](https://github.com/ageller/Firefly/blob/master/data/convertFIREdata_simple.ipynb). It uses the default settings, of the `FIREreader` class while only defining the directory, particle names, and decimation. Also note that with the `Options` class, you can create different preset files to define different configurations you want to load into Firefly (without recreating the entire data set).  This is demonstrated at the bottom of the example with customization linked above. 
 
