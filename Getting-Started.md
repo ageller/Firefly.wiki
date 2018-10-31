@@ -21,18 +21,18 @@ Interaction within Firefly should be intuitive, with the usual click drag and mo
 
 ## Using your own data
 
-If you want to use your own data, you will first need to convert your data to the format needed by Firefly.  We provide python tools to convert FIRE data.  If you have data in another format, you will need to write a converter yourself (or email us and ask us to do it).  We included a simple startup script in this iPython notebook within the data directory that you can use to get started.  There are many options available to customize the viewer and set defaults.  These are explained in detail [here](https://github.com/ageller/Firefly/wiki/Python-Data-Converter).
+If you want to use your own data, you will first need to convert your data to the format needed by Firefly.  We provide python tools to facilitate this, and a few examples that use FIRE simulation data. We included a simple startup script in this iPython notebook within the data directory that you can use to get started.  There are many options available to customize the viewer and set defaults.  These are explained in detail [here](https://github.com/ageller/Firefly/wiki/Python-Data-Converter).
 
 
 ## Additional Notes
 
 * Some browsers store more or less data in the cache.  If you make a change to your data files, and reload the browser, but don't see the expected change in the visualization, this may be because the browser is using old cached files.  In this case, we recommend clearing your browser's cache and reloading.  For instance, in Chrome, you can click "Chrome -> Clear Browsing Data ...", the click the "Clear Data" button in the "Settings" window that is opened.  A long click on the reload button can also bring up a menu allowing you to "Empty Cache and Hard Reload".  Also holding "ctrl+F5" while clicking the reload button may help.  Either (or all) of these should solve this problem. 
 
-* Most browsers will only let you access data from a directory already within the Firefly directory tree.  We recommend keeping all your json files within the data directory, or adding symbolic links within the data directory pointing to elsewhere on your local disk, e.g., 
+* Most browsers will only let you access data from a directory already within the Firefly directory tree.  As such, you should keep all your json files within the data directory, or adding symbolic links within the data directory pointing to elsewhere on your local disk, e.g., 
 ```
     $ ln -s /home/mydirectory/snapdir_xxx  
 ```
-
+If you are using a `Reader` instance from `dataParser.py` then this is required!
 
 * For very large amounts of data, you may need to increase the memory allowed in your browser.  To do so in Chrome, you can launch Chrome from the command line as (and change the numerical size value to something appropriate to your needs) :
 
