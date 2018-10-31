@@ -2,9 +2,12 @@
 * [Getting Started](https://github.com/ageller/Firefly/wiki/Getting-Started)
     * [Installation](https://github.com/ageller/Firefly/wiki/Installation)
     * [Controls](https://github.com/ageller/Firefly/wiki/Controls-In-Firefly)
+    * [Understanding Firefly's Input Requirements](https://github.com/ageller/Firefly/wiki/Understanding-Firefly's-JSON-Output-Requirements)
     * [Managing Multiple Datasets](https://github.com/ageller/Firefly/wiki/Managing-Multiple-Data-Sets)
 * [Python Frontend](https://github.com/ageller/Firefly/wiki/Python-Data-Converter)
-    * Docstring generated documentation coming soon!
+    * [Class: Reader](https://github.com/ageller/Firefly/wiki/The-Reader-Class)
+    * [Class: ParticleGroup](https://github.com/ageller/Firefly/wiki/The-ParticleGroup-Class)
+    * [Class: Options](https://github.com/ageller/Firefly/wiki/The-Options-Class)
 * Advanced Topics
     * [Jupyter Notebook Integration](https://github.com/ageller/Firefly/wiki/Using-Firefly-Within-a-Jupyter-Notebook)
     * [Hosting Firefly on a Cluster](https://github.com/ageller/Firefly/wiki/Hosting-Firefly-on-a-Cluster-Environment)
