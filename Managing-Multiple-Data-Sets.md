@@ -1,4 +1,4 @@
-The python `dataParser.py` code will help you convert your data set into a format that is readable by Firefly. The converted data for Firefly is placed within the "data" directory within a sub-directory defined either by the snapshot number, or by the user-defined `reader.JSONdir`.  The python code also creates a file named `startup.json` in the "data" directory.  This file is the first thing read into Firefly, and tells Firefly where to find the rest of the data files;  it simply contains the name of the directory where your data resides. 
+The code within [`firefly_api`](https://github.com/agurvich/firefly_api/tree/aea17c6efe627de2a8f72357442f084e793a21b8) will help you convert your data set into a format that is readable by Firefly. The converted data for Firefly is placed within the "data" directory within a sub-directory defined either by the snapshot number, or by the user-defined `reader.JSONdir`.  The python code also creates a file named `startup.json` in the "data" directory.  This file is the first thing read into Firefly, and tells Firefly where to find the rest of the data files;  it simply contains the name of the directory where your data resides. 
 
 If `startup.json` does not exist, Firefly will display a button that will allow you to select the directory containing the files you want to load (the directory must contain a `filelist.json` file).  You may choose to simply remove the `startup.json file`, or set the option in your `Reader` instance to not create that file automatically.  In that case, you will always need to select a data directory when Firefly launches.
 
@@ -6,10 +6,11 @@ If you already have a data set loaded and displayed in Firefly, you can load a n
 
 Note, some browsers may show a default warning message that you are about to upload many files to the site and to only do so if you trust the site.  Please allow Firefly to upload these files-- you are not uploading them to the internet. 
 
-Also, note that for most browsers, you will only be able to select a directory that is within your data directory.  You must keep your json files there or adding symbolic links within the data directory pointing to elsewhere on your local disk, e.g., 
+Also, note that for most browsers, you will only be able to select a directory that is within your data directory.  You must keep your json files there or could use symbolic links within the data directory pointing to elsewhere on your local disk, e.g., 
 ```
 $ ln -s /home/mydirectory/snapdir_XXX  
 ``` 
+if you'd rather.
 
 If you have multiple data sets available on your computer and prefer to have a menu of these data files to choose from at the start of Firefly, you can append entries to the `startup.json` file to create a list of directories (using the `Reader` instance's `'append'` option for `write_startup`).  For instance, dataParser.py may create a `startup.json` file that contains the following:
 ```
