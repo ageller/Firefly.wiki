@@ -1,8 +1,9 @@
 ## Base installation
 To install Firefly (on any operating system), please clone this GitHub repository :
 ```
-$ git clone https://github.com/ageller/Firefly.git
+$ git clone --recursive https://github.com/ageller/Firefly.git
 ```
+The `--recursive` flag is necessary to obtain the [`firefly_api`](https://github.com/agurvich/firefly_api) python frontend. If you forget the `--recursive` flag you can follow the instructions on [this stackexchange thread](https://stackoverflow.com/questions/11358082/empty-git-submodule-folder-when-repo-cloned) to update the `firefly_api` submodule. 
 
 Or, if you prefer, you can download the zip file and unpack it. However, you will not be able to pull updated versions of the code (or submit a pull request when you add a cool new feature!).
 
