@@ -27,7 +27,8 @@ One workflow could be to switch to Fly controls.  Fly around to a region of inte
 
 Firefly also contains a user interface (pictured above) that enables further control over what data is displayed.  (This Controls interface is fully customizable, from within the python data converter; see [here](https://github.com/ageller/Firefly/wiki/Python-Data-Converter)).
 
-Within this Controls, you will see the following:
+Within these Controls, you will find various sections that can be expanded by dropdown arrows, and within these sections you will have buttons, sliders and/or input boxes.  For all input boxes, you must hit ``enter" on your keyboard for the value to be recorded by Firefly. 
+ The various sections of these Controls include the following:
 
 ### The top bar
 
