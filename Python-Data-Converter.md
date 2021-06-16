@@ -4,7 +4,7 @@ If you do not have Python already installed, please do so. We recommend installi
 
 ## Python frontend 
 
-The [frontend](https://github.com/agurvich/firefly_api) contains the `Options`,`ParticleGroup`,`Reader`, and `FIREreader` classes that do all the heavy lifting.  There are many options that you can set.  Perhaps the best way to view all of the available options is to print the docstring : 
+The [frontend](https://github.com/ageller/Firefly) contains the `Options`,`ParticleGroup`,`Reader`, and `FIREreader` classes that do all the heavy lifting.  There are many options that you can set.  Perhaps the best way to view all of the available options is to print the docstring : 
 
 ```
 $ python

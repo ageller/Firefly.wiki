@@ -10,7 +10,7 @@
     * Projecting along line-of-sight (in development)
 * [Python Frontend](https://github.com/ageller/Firefly/wiki/Python-Data-Converter)
     * [Class: Reader](https://github.com/ageller/Firefly/wiki/The-Reader-Class)
-    * [Class: ParticleGroup](https://github.com/agurvich/Firefly/wiki/The-ParticleGroup-Class)
+    * [Class: ParticleGroup](https://github.com/ageller/Firefly/wiki/The-ParticleGroup-Class)
     * [Class: Options](https://github.com/ageller/Firefly/wiki/The-Options-Class)
 * Advanced Topics
     * [Jupyter Notebook Integration](https://github.com/ageller/Firefly/wiki/Using-Firefly-Within-a-Jupyter-Notebook)
